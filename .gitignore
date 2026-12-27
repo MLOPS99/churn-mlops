@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+models/
+mlruns/
+mlflow.db
+.venv/
